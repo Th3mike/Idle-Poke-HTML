@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em Breve - Servidor em Desenvolvimento</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-color: #0f172a;
+            --text-main: #ffffff;
+            --text-secondary: #cbd5e1;
+            --accent-color: #22c55e;
+            --discord-color: #5865F2;
+            --discord-hover: #4752c4;
+        }
+
+        body {
+            min-height: 100vh;
+            background: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            padding: 40px 20px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .status {
+            display: inline-block;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            padding: 5px 15px;
+            border-radius: 50px;
+            background: rgba(34, 197, 94, 0.1);
+        }
+
+        h1 {
+            font-size: clamp(2rem, 8vw, 3.5rem);
+            margin-bottom: 24px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1.1;
+        }
+
+        p {
+            font-size: clamp(1rem, 4vw, 1.2rem);
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .discord-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--discord-color);
+            color: white;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 15px rgba(88, 101, 242, 0.3);
+            width: 100%;
+            max-width: 280px;
+        }
+
+        .discord-btn:hover {
+            background: var(--discord-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(88, 101, 242, 0.4);
+        }
+
+        .discord-btn:active {
+            transform: translateY(-1px);
+        }
+
+        /* Media Queries para ajustes finos */
+        @media (max-width: 480px) {
+            .container {
+                padding: 20px 10px;
+            }
+            
+            h1 {
+                margin-bottom: 16px;
+            }
+
+            p {
+                margin-bottom: 30px;
+            }
+
+            .discord-btn {
+                padding: 14px 30px;
+                font-size: 1rem;
+            }
+        }
+
+        /* Suporte para modo de cores reduzidas/acessibilidade */
+        @media (prefers-reduced-motion: reduce) {
+            .container {
+                animation: none;
+            }
+            .discord-btn {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="status">Servidor em desenvolvimento</div>
+
+        <h1>Estamos chegando!</h1>
+
+        <p>
+            Nossa equipe está trabalhando para deixar tudo pronto. 
+            Entre em nosso Discord para acompanhar a data oficial de lançamento.
+        </p>
+
+        <a
+            href="https://discord.gg/H7NpRT9zAn"
+            target="_blank"
+            class="discord-btn"
+        >
+            Entrar no Discord
+        </a>
+    </div>
+</body>
+</html>
